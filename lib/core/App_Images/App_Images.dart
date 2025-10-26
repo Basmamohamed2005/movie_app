@@ -22,4 +22,6 @@ class AppAssets {
   static const String routeLogo = '${BASE_PATH}routeLogo.png';
   static const String startWatching = '${BASE_PATH}startWatching.png';
   static const String supervisedBy = '${BASE_PATH}Supervised by Mohamed Nabil.png';
+  static const String google = '${BASE_PATH}google.png';
+
 }

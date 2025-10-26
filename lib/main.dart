@@ -23,6 +23,7 @@ class MyApp extends StatelessWidget {
    var appConfigProvider=Provider.of<AppConfigProvider>(context);
 
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       localizationsDelegates:AppLocalizations.localizationsDelegates ,
       supportedLocales:AppLocalizations.supportedLocales ,
       locale: Locale(appConfigProvider.local),
@@ -32,11 +33,11 @@ class MyApp extends StatelessWidget {
         HomeScreen.routeName:(context)=>HomeScreen(),
         ForgetPasswordScreen.routeName:(context)=>ForgetPasswordScreen(),
         LoginScreen.routeName:(context)=>LoginScreen(),
-        LoginScreen.routeName:(context)=>RegisterScreen(),
+        RegisterScreen.routeName:(context)=>RegisterScreen(),
 
 
       },
-      initialRoute: SplashScreen.routeName,
+      initialRoute: RegisterScreen.routeName,
 
     );
   }

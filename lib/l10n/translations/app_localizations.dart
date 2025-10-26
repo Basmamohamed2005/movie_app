@@ -245,7 +245,7 @@ abstract class AppLocalizations {
   /// No description provided for @forgetPassword.
   ///
   /// In en, this message translates to:
-  /// **'Forgot Password?'**
+  /// **'Forgot Password ?'**
   String get forgetPassword;
 
   /// No description provided for @login.
@@ -257,7 +257,7 @@ abstract class AppLocalizations {
   /// No description provided for @dontHaveAccount.
   ///
   /// In en, this message translates to:
-  /// **'Don’t have an account?'**
+  /// **'Don’t Have Account ?'**
   String get dontHaveAccount;
 
   /// No description provided for @oR.
@@ -269,7 +269,7 @@ abstract class AppLocalizations {
   /// No description provided for @loginWithGoogle.
   ///
   /// In en, this message translates to:
-  /// **'Login with Google'**
+  /// **'Login With Google'**
   String get loginWithGoogle;
 
   /// No description provided for @createOne.
@@ -331,6 +331,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Pick Avatar'**
   String get pickAvatar;
+
+  /// No description provided for @register.
+  ///
+  /// In en, this message translates to:
+  /// **'Register'**
+  String get register;
+
+  /// No description provided for @createAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Account'**
+  String get createAccount;
+
+  /// No description provided for @alreadyHaveAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Already Have Account ?'**
+  String get alreadyHaveAccount;
+
+  /// No description provided for @avatar.
+  ///
+  /// In en, this message translates to:
+  /// **'Avatar'**
+  String get avatar;
 }
 
 class _AppLocalizationsDelegate
