@@ -27,7 +27,7 @@
   "forgetPassword": "هل نسيت كلمة المرور؟",
   "login": "تسجيل الدخول",
   "dontHaveAccount": "ليس لديك حساب؟",
-  "oR": "أو",
+  "Or": "أو",
   "loginWithGoogle": "تسجيل الدخول باستخدام Google",
   "createOne": "أنشئ حسابًا جديدًا",
   "verifyEmail": "تأكيد البريد الإلكتروني",
@@ -38,5 +38,9 @@
   "deleteAccount": "حذف الحساب",
   "resetPassword": "إعادة تعيين كلمة المرور",
   "updateData": "تحديث البيانات",
-  "pickAvatar": "اختر صورة شخصية"
+  "pickAvatar": "اختر صورة شخصية",
+  "register" : "تسجيل",
+  "createAccount" : "إنشاء حساب",
+  "alreadyHaveAccount" : "هل لديك حساب بالفعل؟",
+  "avatar": "الصورة الرمزية"
 }
