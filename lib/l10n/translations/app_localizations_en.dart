@@ -86,19 +86,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get phoneNumber => 'Phone Number';
 
   @override
-  String get forgetPassword => 'Forgot Password?';
+  String get forgetPassword => 'Forgot Password ?';
 
   @override
   String get login => 'Login';
 
   @override
-  String get dontHaveAccount => 'Don’t have an account?';
+  String get dontHaveAccount => 'Don’t Have Account ?';
 
   @override
   String get oR => 'OR';
 
   @override
-  String get loginWithGoogle => 'Login with Google';
+  String get loginWithGoogle => 'Login With Google';
 
   @override
   String get createOne => 'Create One';
@@ -129,4 +129,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pickAvatar => 'Pick Avatar';
+
+  @override
+  String get register => 'Register';
+
+  @override
+  String get createAccount => 'Create Account';
+
+  @override
+  String get alreadyHaveAccount => 'Already Have Account ?';
+
+  @override
+  String get avatar => 'Avatar';
 }

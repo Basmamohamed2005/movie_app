@@ -94,7 +94,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get dontHaveAccount => 'ليس لديك حساب؟';
 
   @override
-  String get oR => 'أو';
+  String get oR => 'OR';
 
   @override
   String get loginWithGoogle => 'تسجيل الدخول باستخدام Google';
@@ -128,4 +128,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get pickAvatar => 'اختر صورة شخصية';
+
+  @override
+  String get register => 'تسجيل';
+
+  @override
+  String get createAccount => 'إنشاء حساب';
+
+  @override
+  String get alreadyHaveAccount => 'هل لديك حساب بالفعل؟';
+
+  @override
+  String get avatar => 'الصورة الرمزية';
 }
